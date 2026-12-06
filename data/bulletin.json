@@ -1,6 +1,6 @@
 {
  "base_used": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific",
- "generated": "2026-12-05T19:01:25.894713Z",
+ "generated": "2026-12-06T00:59:23.716899Z",
  "observations": {
   "discovery": {
    "code": "CWDR",
@@ -8,36 +8,6 @@
    "lon": -123.2258,
    "name": "Discovery Island",
    "readings": [
-    {
-     "dir": 4,
-     "gust": 13.4,
-     "kn": 10.5,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 348,
-     "gust": 13.5,
-     "kn": 8.8,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 347,
-     "gust": 14.6,
-     "kn": 8.8,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 353,
-     "gust": 15.6,
-     "kn": 10.3,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 343,
-     "gust": 14.7,
-     "kn": 8.0,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 343,
      "gust": 11.8,
@@ -217,6 +187,36 @@
      "gust": 13.0,
      "kn": 10.4,
      "t": "2026-12-05T18:00:00.000Z"
+    },
+    {
+     "dir": 94,
+     "gust": 18.1,
+     "kn": 13.6,
+     "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": 92,
+     "gust": 17.5,
+     "kn": 14.7,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 93,
+     "gust": 16.7,
+     "kn": 13.6,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": 96,
+     "gust": 16.7,
+     "kn": 13.3,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 84,
+     "gust": 16.0,
+     "kn": 13.0,
+     "t": "2026-12-05T23:00:00.000Z"
     }
    ]
   },
@@ -226,36 +226,6 @@
    "lon": -123.4393,
    "name": "Esquimalt Harbour",
    "readings": [
-    {
-     "dir": 351,
-     "gust": 6.0,
-     "kn": 3.8,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 354,
-     "gust": 4.6,
-     "kn": 4.0,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 358,
-     "gust": 5.1,
-     "kn": 4.0,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 350,
-     "gust": 6.3,
-     "kn": 4.3,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 349,
-     "gust": 4.9,
-     "kn": 3.6,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 349,
      "gust": 6.0,
@@ -435,6 +405,42 @@
      "gust": 6.4,
      "kn": 5.0,
      "t": "2026-12-05T18:00:00.000Z"
+    },
+    {
+     "dir": 50,
+     "gust": 8.3,
+     "kn": 4.1,
+     "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": 56,
+     "gust": 8.9,
+     "kn": 2.9,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 39,
+     "gust": 9.0,
+     "kn": 4.9,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": 34,
+     "gust": 9.4,
+     "kn": 5.0,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 20,
+     "gust": 8.4,
+     "kn": 5.7,
+     "t": "2026-12-05T23:00:00.000Z"
+    },
+    {
+     "dir": 9,
+     "gust": 8.5,
+     "kn": 5.9,
+     "t": "2026-12-06T00:00:00.000Z"
     }
    ]
   },
@@ -444,36 +450,6 @@
    "lon": -123.2369,
    "name": "Kelp Reefs",
    "readings": [
-    {
-     "dir": 354,
-     "gust": 11.8,
-     "kn": 8.6,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 338,
-     "gust": 11.9,
-     "kn": 9.0,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 325,
-     "gust": 11.3,
-     "kn": 8.8,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 325,
-     "gust": 9.8,
-     "kn": 8.0,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 326,
-     "gust": 12.3,
-     "kn": 9.7,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 334,
      "gust": 11.7,
@@ -659,6 +635,36 @@
      "gust": 9.4,
      "kn": 4.8,
      "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": 109,
+     "gust": 9.8,
+     "kn": 7.6,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 101,
+     "gust": 8.5,
+     "kn": 6.0,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": 81,
+     "gust": 6.3,
+     "kn": 4.0,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 68,
+     "gust": 8.1,
+     "kn": 6.0,
+     "t": "2026-12-05T23:00:00.000Z"
+    },
+    {
+     "dir": 61,
+     "gust": 11.0,
+     "kn": 6.8,
+     "t": "2026-12-06T00:00:00.000Z"
     }
    ]
   },
@@ -668,36 +674,6 @@
    "lon": -123.5314,
    "name": "Race Rocks",
    "readings": [
-    {
-     "dir": 350,
-     "gust": 8.5,
-     "kn": 5.6,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 11,
-     "gust": 9.3,
-     "kn": 6.9,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 14,
-     "gust": 13.0,
-     "kn": 9.4,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 338,
-     "gust": 11.6,
-     "kn": 6.4,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 9,
-     "gust": 6.5,
-     "kn": 4.6,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 36,
      "gust": 7.8,
@@ -883,6 +859,36 @@
      "gust": 21.7,
      "kn": 16.7,
      "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": null,
+     "gust": 23.7,
+     "kn": 20.5,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 55,
+     "gust": 24.1,
+     "kn": 19.4,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": null,
+     "gust": 21.8,
+     "kn": 18.8,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 42,
+     "gust": 22.1,
+     "kn": 17.4,
+     "t": "2026-12-05T23:00:00.000Z"
+    },
+    {
+     "dir": 36,
+     "gust": 20.4,
+     "kn": 17.0,
+     "t": "2026-12-06T00:00:00.000Z"
     }
    ]
   },
@@ -892,36 +898,6 @@
    "lon": -123.0458,
    "name": "Saturna Island",
    "readings": [
-    {
-     "dir": 288,
-     "gust": 4.7,
-     "kn": 1.0,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 273,
-     "gust": 6.1,
-     "kn": 1.7,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 277,
-     "gust": 10.3,
-     "kn": 2.3,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 278,
-     "gust": 11.2,
-     "kn": 2.5,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 274,
-     "gust": 10.3,
-     "kn": 2.5,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 274,
      "gust": 8.8,
@@ -1101,6 +1077,42 @@
      "gust": 12.4,
      "kn": 9.9,
      "t": "2026-12-05T18:00:00.000Z"
+    },
+    {
+     "dir": 96,
+     "gust": 15.4,
+     "kn": 12.1,
+     "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": 93,
+     "gust": 14.6,
+     "kn": 12.0,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 91,
+     "gust": 13.8,
+     "kn": 11.0,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": 79,
+     "gust": 12.7,
+     "kn": 10.6,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 69,
+     "gust": 12.9,
+     "kn": 10.3,
+     "t": "2026-12-05T23:00:00.000Z"
+    },
+    {
+     "dir": 58,
+     "gust": 12.8,
+     "kn": 11.1,
+     "t": "2026-12-06T00:00:00.000Z"
     }
    ]
   },
@@ -1110,36 +1122,6 @@
    "lon": -123.426,
    "name": "Victoria Int'l",
    "readings": [
-    {
-     "dir": 306,
-     "gust": null,
-     "kn": 5.8,
-     "t": "2026-12-04T08:00:00.000Z"
-    },
-    {
-     "dir": 309,
-     "gust": null,
-     "kn": 7.0,
-     "t": "2026-12-04T09:00:00.000Z"
-    },
-    {
-     "dir": 279,
-     "gust": null,
-     "kn": 4.6,
-     "t": "2026-12-04T10:00:00.000Z"
-    },
-    {
-     "dir": 323,
-     "gust": null,
-     "kn": 6.8,
-     "t": "2026-12-04T11:00:00.000Z"
-    },
-    {
-     "dir": 277,
-     "gust": null,
-     "kn": 3.7,
-     "t": "2026-12-04T12:00:00.000Z"
-    },
     {
      "dir": 290,
      "gust": null,
@@ -1303,6 +1285,12 @@
      "t": "2026-12-05T15:00:00.000Z"
     },
     {
+     "dir": 261,
+     "gust": null,
+     "kn": 2.7,
+     "t": "2026-12-05T16:00:00.000Z"
+    },
+    {
      "dir": 274,
      "gust": null,
      "kn": 1.9,
@@ -1313,6 +1301,42 @@
      "gust": null,
      "kn": 1.3,
      "t": "2026-12-05T18:00:00.000Z"
+    },
+    {
+     "dir": 0,
+     "gust": null,
+     "kn": 0.6,
+     "t": "2026-12-05T19:00:00.000Z"
+    },
+    {
+     "dir": 73,
+     "gust": null,
+     "kn": 3.7,
+     "t": "2026-12-05T20:00:00.000Z"
+    },
+    {
+     "dir": 82,
+     "gust": null,
+     "kn": 6.8,
+     "t": "2026-12-05T21:00:00.000Z"
+    },
+    {
+     "dir": 75,
+     "gust": null,
+     "kn": 6.4,
+     "t": "2026-12-05T22:00:00.000Z"
+    },
+    {
+     "dir": 89,
+     "gust": null,
+     "kn": 5.8,
+     "t": "2026-12-05T23:00:00.000Z"
+    },
+    {
+     "dir": 67,
+     "gust": null,
+     "kn": 5.2,
+     "t": "2026-12-06T00:00:00.000Z"
     }
    ]
   }
@@ -1324,13 +1348,13 @@
     "text": "Monday: Wind southeast 5 to 15 knots becoming southeast 10 to 20 in the afternoon. Tuesday: Wind southeast 15 to 20 knots veering to southwest 25. Wednesday: Wind south 20 knots."
    },
    "forecast": {
-    "text": "Today Tonight and Sunday.: Wind southeasterly 5 to 15 knots becoming light this evening then becoming southeast 5 to 15 Sunday morning. Showers Sunday evening."
+    "text": "Tonight and Sunday.: Wind southeasterly 5 to 15 knots becoming light this evening then becoming southeast 5 to 15 Sunday morning. Showers Sunday evening."
    },
-   "issued": "2026-12-05T17:31:00Z",
+   "issued": "2026-12-05T23:02:00Z",
    "label": "Haro Strait",
    "notes": "",
-   "published": "2026-12-05T17:31:49Z",
-   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/17/20261205T173149.833Z_MSC_MarineWeather_m0000064_en.xml",
+   "published": "2026-12-05T23:02:04Z",
+   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/23/20261205T230204.948Z_MSC_MarineWeather_m0000064_en.xml",
    "warnings": [],
    "waves": ""
   },
@@ -1340,13 +1364,13 @@
     "text": "Monday: Wind light becoming easterly 5 to 15 knots in the afternoon. Tuesday: Wind southwest 10 to 20 knots increasing to southwest 25 to 30. Wednesday: Wind southwest 20 knots."
    },
    "forecast": {
-    "text": "Today Tonight and Sunday.: Wind southeasterly 10 to 15 knots diminishing to light this evening then becoming southeast 5 to 15 near noon Sunday. Wind becoming westerly 5 to 15 Sunday evening. Showers Sunday evening."
+    "text": "Tonight and Sunday.: Wind southeasterly 10 to 15 knots diminishing to light this evening then becoming southeast 5 to 15 near noon Sunday. Wind becoming westerly 5 to 15 Sunday evening. Showers Sunday evening."
    },
-   "issued": "2026-12-05T17:31:00Z",
+   "issued": "2026-12-05T23:01:00Z",
    "label": "Juan de Fuca Strait — east entrance",
    "notes": "",
-   "published": "2026-12-05T17:31:29Z",
-   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/17/20261205T173129.826Z_MSC_MarineWeather_m0000009_en.xml",
+   "published": "2026-12-05T23:01:54Z",
+   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/23/20261205T230154.963Z_MSC_MarineWeather_m0000009_en.xml",
    "warnings": [],
    "waves": ""
   },
@@ -1356,13 +1380,13 @@
     "text": "Monday: Wind southeast 10 to 15 knots increasing to southeast 25 in the afternoon. Tuesday: Wind southeast 25 knots veering to southwest 10 to 20 late in the day. Wednesday: Wind southeast 25 knots."
    },
    "forecast": {
-    "text": "Today Tonight and Sunday.: Wind southeast 5 to 15 knots becoming east 10 this evening except southeast 15 over northern sections. Wind becoming southeast 15 Sunday afternoon except southeast 20 over northern sections. Showers Sunday late in the day."
+    "text": "Tonight and Sunday.: Wind southeast 5 to 15 knots becoming east 10 this evening except southeast 15 over northern sections. Wind becoming southeast 15 Sunday afternoon except southeast 20 over northern sections. Showers Sunday late in the day."
    },
-   "issued": "2026-12-05T17:31:00Z",
+   "issued": "2026-12-05T23:01:00Z",
    "label": "Strait of Georgia — south of Nanaimo",
    "notes": "",
-   "published": "2026-12-05T17:31:39Z",
-   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/17/20261205T173139.846Z_MSC_MarineWeather_m0000028_en.xml",
+   "published": "2026-12-05T23:01:44Z",
+   "source": "https://dd.weather.gc.ca/20261205/WXO-DD/marine_weather/pacific/23/20261205T230144.968Z_MSC_MarineWeather_m0000028_en.xml",
    "warnings": [],
    "waves": ""
   }
